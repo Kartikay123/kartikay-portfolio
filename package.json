@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal portfolio of Kartikay Gupta — Frontend / Full-Stack Engineer",
+  "description": "Personal portfolio of Kartikay Gupta — Full-Stack + AI Engineer",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

@@ -79,7 +79,7 @@ export default function Experience() {
           eyebrow="Career"
           title="Where I’ve made an"
           highlight="impact."
-          subtitle="From React products and Node.js APIs to Spring Boot microservices and data-rich dashboards — building full-stack products since 2024."
+          subtitle="From React products and Spring Boot microservices to agentic AI assistants built with LangGraph — shipping full-stack products since 2024."
         />
 
         <div className="relative mx-auto max-w-3xl">

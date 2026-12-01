@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Row, Col } from 'react-bootstrap'
-import { FiCode, FiLayout, FiServer, FiTool } from 'react-icons/fi'
+import { FiCode, FiCpu, FiDatabase, FiLayout, FiServer, FiTool } from 'react-icons/fi'
 import SectionHeading from './SectionHeading'
 import { skillGroups } from '../data/portfolio'
 import { fadeUp, scaleIn, staggerContainer, viewportOnce } from '../lib/motion'
@@ -9,6 +9,8 @@ const groupIcon = {
   code: FiCode,
   layout: FiLayout,
   server: FiServer,
+  ai: FiCpu,
+  database: FiDatabase,
   tool: FiTool,
 }
 
@@ -34,14 +36,14 @@ export default function Skills() {
           eyebrow="Tech stack"
           title="Tools I build"
           highlight="with."
-          subtitle="From low-level design to pixel-perfect UI — a stack tuned for shipping scalable products fast."
+          subtitle="From low-level design and pixel-perfect UI to agentic AI workflows — a stack tuned for shipping scalable products fast."
         />
 
         <Row className="g-4">
           {skillGroups.map((group, i) => {
             const GroupIcon = groupIcon[group.icon] ?? FiCode
             return (
-              <Col key={group.title} xs={12} md={6} className="d-flex">
+              <Col key={group.title} xs={12} md={6} lg={4} className="d-flex">
                 <motion.div
                   variants={fadeUp}
                   initial="hidden"

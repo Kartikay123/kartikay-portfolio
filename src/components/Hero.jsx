@@ -17,6 +17,7 @@ import {
   SiTailwindcss,
   SiDocker,
   SiPython,
+  SiLangchain,
 } from 'react-icons/si'
 import { profile } from '../data/portfolio'
 import { useTypewriter } from '../hooks/useTypewriter'
@@ -37,6 +38,7 @@ const orbitIcons = [
   { icon: SiTailwindcss, color: '#06B6D4' },
   { icon: SiDocker, color: '#2496ED' },
   { icon: SiPython, color: '#3776AB' },
+  { icon: SiLangchain, color: '#14B8A6' },
 ]
 
 // Evenly distribute the icons around the ring (start at the top, sweep clockwise).

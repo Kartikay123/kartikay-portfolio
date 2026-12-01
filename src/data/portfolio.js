@@ -1,6 +1,5 @@
 /**
  * Single source of truth for portfolio content, derived from the résumé.
- * NOTE: Social URLs are best-guess placeholders — update them to the real handles.
  */
 
 import {
@@ -11,10 +10,14 @@ import {
   SiPython,
   SiCplusplus,
   SiMysql,
+  SiPostgresql,
+  SiMongodb,
   SiRedis,
   SiDocker,
   SiGit,
   SiSpringboot,
+  SiSpringsecurity,
+  SiFastapi,
   SiOpenjdk,
   SiTypescript,
   SiTailwindcss,
@@ -23,27 +26,43 @@ import {
   SiCss,
   SiStorybook,
   SiFirebase,
+  SiOpenai,
+  SiLangchain,
+  SiLanggraph,
 } from "react-icons/si";
 import { FaAws } from "react-icons/fa6";
-import { TbSitemap, TbApi, TbTopologyStar3, TbRobot } from "react-icons/tb";
+import { VscVscode } from "react-icons/vsc";
+import {
+  TbSitemap,
+  TbApi,
+  TbTopologyStar3,
+  TbRobot,
+  TbFileSearch,
+  TbVector,
+} from "react-icons/tb";
 
 export const profile = {
   name: "Kartikay Gupta",
   firstName: "Kartikay",
   initials: "KG",
-  roles: ["Full-Stack Developer", "Software Engineer", "Frontend Engineer"],
-  title: "Full-Stack Software Engineer",
+  roles: [
+    "Full-Stack Developer",
+    "AI Engineer",
+    "Software Engineer",
+    "Frontend Engineer",
+  ],
+  title: "Full-Stack + AI Engineer",
   location: "Pune, Maharashtra, India",
   email: "kartikg052@gmail.com",
   phone: "+91 74896 57221",
   phoneRaw: "+917489657221",
   tagline:
-    "I build fast, scalable products end to end — React interfaces, Node.js APIs, Spring Boot microservices and data-rich dashboards.",
+    "I build fast, scalable products end to end — React interfaces, Node.js and FastAPI backends, Spring Boot microservices and agentic AI assistants powered by LangGraph and RAG.",
   about: [
-    "I'm a software engineer who loves turning complex requirements into clean, scalable products — with a focus on frontend architecture, performance, authentication and data-rich dashboards. Right now I'm a Full Stack Developer + AI at micro1.ai, where I've shipped 48+ features on Feather, their internal platform, and built the component library behind 7+ internal products.",
+    "I'm a software engineer who loves turning complex requirements into clean, scalable products — with a focus on frontend architecture, agentic AI, authentication and data-rich dashboards. Right now I'm a Full Stack Developer + AI at micro1.ai, where I built Feather's agentic AI assistant that lets 700 AI trainers and reviewers resolve their own queries in chat, shipped 38+ features on the platform, and built the component library behind 7+ internal products.",
     "Before that, I led frontend development for a multi-sport analytics platform, designed real-time Spring Boot microservices, built a centralized OAuth 2.0 identity provider, and shipped Node.js APIs for an academic platform. When I’m not shipping features, you’ll find me on LeetCode — 1000+ problems solved, a peak rating of 1831, and a Smart India Hackathon National Finalist run to show for it.",
   ],
-  resumeUrl: "/Kartikay_Gupta_Resume.pdf?v=5",
+  resumeUrl: "/Kartikay_Gupta_Resume.pdf?v=6",
   social: {
     github: "https://github.com/Kartikay123",
     linkedin: "https://www.linkedin.com/in/kartikay-gupta-1498a7200/",
@@ -79,21 +98,43 @@ export const skillGroups = [
       { name: "Redux", icon: SiRedux, color: "#764ABC" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
       { name: "Bootstrap", icon: SiBootstrap, color: "#7952B3" },
+      { name: "Storybook", icon: SiStorybook, color: "#FF4785" },
       { name: "HTML", icon: SiHtml5, color: "#E34F26" },
       { name: "CSS", icon: SiCss, color: "#663399" },
-      { name: "Storybook", icon: SiStorybook, color: "#FF4785" },
     ],
   },
   {
-    title: "Backend & Data",
+    title: "Backend",
     icon: "server",
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
+      { name: "FastAPI", icon: SiFastapi, color: "#009688" },
       { name: "Spring Boot", icon: SiSpringboot, color: "#6DB33F" },
+      { name: "Spring Security", icon: SiSpringsecurity, color: "#6DB33F" },
       { name: "REST APIs", icon: TbApi, color: "#10B981" },
       { name: "Microservices", icon: TbTopologyStar3, color: "#F59E0B" },
+    ],
+  },
+  {
+    title: "AI & LLM",
+    icon: "ai",
+    skills: [
+      { name: "OpenAI API", icon: SiOpenai, color: "#10A37F" },
+      { name: "LangChain", icon: SiLangchain, color: "#14B8A6" },
+      { name: "LangGraph", icon: SiLanggraph, color: "#A78BFA" },
+      { name: "Agentic Workflows", icon: TbRobot, color: "#EC4899" },
+      { name: "RAG", icon: TbFileSearch, color: "#F59E0B" },
+      { name: "pgvector", icon: TbVector, color: "#38BDF8" },
+    ],
+  },
+  {
+    title: "Databases",
+    icon: "database",
+    skills: [
+      { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
       { name: "MySQL", icon: SiMysql, color: "#4479A1" },
       { name: "Redis", icon: SiRedis, color: "#FF4438" },
+      { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
     ],
   },
@@ -104,8 +145,8 @@ export const skillGroups = [
       { name: "Git", icon: SiGit, color: "#F05032" },
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
       { name: "AWS", icon: FaAws, color: "#FF9900" },
+      { name: "VS Code", icon: VscVscode, color: "#007ACC" },
       { name: "System Design", icon: TbSitemap, color: "#8B5CF6" },
-      { name: "AI Agents", icon: TbRobot, color: "#EC4899" },
     ],
   },
 ];
@@ -118,13 +159,24 @@ export const experiences = [
     period: "Mar 2026 — Present",
     current: true,
     summary:
-      "Shipping full-stack features on Feather, micro1's internal platform, and the shared component library behind 7+ internal products.",
+      "Building Feather's agentic AI assistant, shipping full-stack features on micro1's internal platform, and maintaining the shared component library behind 7+ internal products.",
     points: [
-      "Built 48+ features for Feather, an internal platform, using React, Node.js, Redux, Tailwind CSS and MySQL.",
-      "Improved the platform with responsive UI, reusable task templates and validation, performance enhancements, rate-limiting middleware and database locking for concurrent requests.",
-      "Created a reusable component library with React, TypeScript, Shoelace, Tailwind CSS and Storybook to support 7+ internal products and improve UI consistency.",
+      "Built a reusable component library for 7+ internal products using React, TypeScript, Shoelace, Tailwind CSS and Storybook — improving UI consistency and readability across the platform while reducing development time.",
+      "Built Feather's agentic AI assistant that lets 700 AI trainers and reviewers resolve their own queries in chat — pending tasks, task requirements, why a submission was rejected, checks against project guidelines and draft review feedback. It now resolves most queries without manual support.",
+      "Engineered the assistant with a React + TypeScript chat UI, a Python/FastAPI backend, a LangGraph + LangChain workflow, tool calling over Feather APIs and RAG over project guidelines using PostgreSQL/pgvector embeddings.",
+      "Shipped 38+ features on Feather with React, Node.js, Redux, Tailwind CSS and PostgreSQL — improved web performance and responsiveness, built reusable task templates with validation, added rate-limiting middleware and used database locking for safe concurrent requests.",
     ],
-    tech: ["React", "Node.js", "Redux", "MySQL", "TypeScript", "Storybook"],
+    tech: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "FastAPI",
+      "LangGraph",
+      "LangChain",
+      "PostgreSQL",
+      "pgvector",
+      "Storybook",
+    ],
   },
   {
     company: "ZaarviQ",
@@ -135,10 +187,10 @@ export const experiences = [
     summary:
       "Owned both backend microservices and the frontend for TrainingSets — a B2C multi-sport analytics platform built on large, real-time activity datasets.",
     points: [
-      "Designed Spring Boot microservices and WebSocket-based communication for real-time athlete–coach messaging, with modular services for low-latency message handling.",
-      "Built a centralized OAuth 2.0 identity provider using Spring Security and Spring Authorization Server, enabling SSO and JWT-based authentication across platform services.",
-      "Led frontend development of TrainingSets, a multi-sport analytics platform, delivering 40+ physiological metrics and 50+ visualizations using React and Apache ECharts.",
-      "Owned low-level design for WorkoutStudio and PlanBuilder, defining component hierarchies, state flows and API integration layers — reduced feature development time by 25%.",
+      "Architected backend Spring Boot microservices enabling real-time athlete–coach communication via WebSockets — designed the end-to-end architecture and built modular, horizontally scalable services with low-latency message handling.",
+      "Integrated a centralized OAuth 2.0 identity provider using Spring Boot, Spring Security and Spring Authorization Server as Authorization and Resource Server; owned the LLD and architecture, enabling secure SSO and JWT-based authentication across platform services.",
+      "Led frontend development of TrainingSets, a B2C multi-sport analytics platform, building scalable UI with React, JavaScript and Bootstrap — delivered 40+ physiological metrics and 50+ data visualizations via high-performance Apache ECharts dashboards.",
+      "Owned low-level design for WorkoutStudio and PlanBuilder, architecting reusable component hierarchies, state flows and API integration layers — reduced feature development time by 25%.",
     ],
     tech: [
       "Spring Boot",
@@ -156,11 +208,11 @@ export const experiences = [
     period: "Jun 2024 — Aug 2025",
     current: false,
     summary:
-      "Built client-facing React apps, Node.js APIs for the Gurukul academic platform, and marketing pages for an international trade event.",
+      "Built a client-facing React app and Node.js APIs for Gurukul, an internal professor–student collaboration platform, plus marketing pages for an international trade event.",
     points: [
-      "Built and optimized a client-facing React application with Tailwind CSS and Redux; applied code splitting, lazy loading, memoization and bundle optimization to improve page performance.",
-      "Developed Node.js REST APIs and MySQL data logic for Gurukul, supporting assignments, feedback, test announcements, student groups and professor–student requests.",
-      "Created marketing landing pages and 12 case-study pages for the ITSA trade event in Germany using HTML, CSS, Bootstrap and JavaScript.",
+      "Built and optimized a client-facing React, Redux and Tailwind CSS app with a modular component architecture — code splitting, lazy loading, memoization and smaller bundles for faster page loads.",
+      "Built Node.js REST APIs with MySQL for Gurukul, an internal professor–student collaboration platform covering assignments, feedback, groups and requests.",
+      "Designed marketing landing pages and 12 case-study pages for the ITSA trade event in Germany using HTML, CSS, Bootstrap and JavaScript.",
     ],
     tech: ["React", "Redux", "Tailwind CSS", "Node.js", "MySQL", "Performance"],
   },

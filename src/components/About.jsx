@@ -3,7 +3,7 @@ import {
   FiServer,
   FiLayout,
   FiZap,
-  FiGitBranch,
+  FiCpu,
   FiBriefcase,
   FiMapPin,
   FiMail,
@@ -14,9 +14,14 @@ import { fadeUp, scaleIn, staggerContainer, viewportOnce } from '../lib/motion'
 
 const highlights = [
   {
+    icon: FiCpu,
+    title: 'Agentic AI Systems',
+    text: 'LangGraph + LangChain agents with tool calling and RAG over pgvector — serving 700 trainers and reviewers.',
+  },
+  {
     icon: FiLayout,
     title: 'Scalable UI Architecture',
-    text: 'Reusable component systems & design-system thinking across 7+ products.',
+    text: 'Reusable component systems across 7+ products — code-split, lazy-loaded and memoized for speed.',
   },
   {
     icon: FiServer,
@@ -27,11 +32,6 @@ const highlights = [
     icon: FiZap,
     title: 'Data-Rich Dashboards',
     text: '40+ metrics and 50+ Apache ECharts visualizations, tuned for large datasets.',
-  },
-  {
-    icon: FiGitBranch,
-    title: 'Performance & DX',
-    text: 'Code-splitting, lazy loading and memoization — validated with Lighthouse & DevTools.',
   },
 ]
 
@@ -49,7 +49,7 @@ export default function About() {
           eyebrow="About me"
           title="Engineer who sweats the"
           highlight="details."
-          subtitle="A full-stack engineer turning complex problems into clean, performant products — from React interfaces to Spring Boot services."
+          subtitle="A full-stack engineer turning complex problems into clean, performant products — from React interfaces and Spring Boot services to agentic AI assistants."
         />
 
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-16">
